@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Utkarsh Waghmare: Full-Stack &amp; AI Engineer</title>
+  <meta name="description" content="Utkarsh Waghmare, a Full-Stack & AI Engineer from PICT Pune. RAG assistants, AI agents and production web apps built with Python, FastAPI, React and PostgreSQL." />
+  <meta property="og:title" content="Utkarsh Waghmare: Full-Stack & AI Engineer" />
+  <meta property="og:description" content="I build AI-powered web apps that cite their sources, survive real users, and stay up in production." />
+  <meta property="og:type" content="website" />
+  <!-- After deploying, replace SITE_URL with your real domain (link previews need absolute URLs) -->
+  <meta property="og:url" content="https://SITE_URL/" />
+  <meta property="og:image" content="https://SITE_URL/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Utkarsh Waghmare, Full-Stack & AI Engineer" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://SITE_URL/assets/og-image.png" />
+  <meta name="theme-color" content="#0c0e12" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>
+    // Apply saved theme before paint to avoid a flash
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ========== NAV ========== -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#home" class="nav__logo" aria-label="Home">uw<span>.</span></a>
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#notes">Notes</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle light and dark theme">
+          <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="icon-btn nav__menu" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ========== 1. HERO ========== -->
+    <section class="hero" id="home">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="badge reveal"><span class="dot"></span> Open to internships &amp; full-time SDE / AI roles · 2027 batch</p>
+          <h1 class="hero__title reveal">Hi, I'm Utkarsh,<br />a <span class="hl">Full-Stack &amp; AI</span> Engineer.</h1>
+          <p class="hero__lead reveal">I build AI-powered web apps that cite their sources, survive real users, and stay up in production.</p>
+          <p class="hero__intro reveal">Final-year engineering student at PICT Pune. I build full-stack applications with Python, FastAPI, React and PostgreSQL, specialising in RAG and AI agents. I care about the parts after the demo: tests, root-cause analysis, and deployments that don't break anything.</p>
+          <div class="hero__cta reveal">
+            <a href="#work" class="btn btn--primary">View My Work <span aria-hidden="true">→</span></a>
+            <a href="#contact" class="btn btn--ghost">Hire Me</a>
+          </div>
+          <ul class="socials reveal" aria-label="Social links">
+            <li><a href="https://github.com/beutkarshh" target="_blank" rel="noopener" aria-label="GitHub"><i class="devicon-github-original"></i></a></li>
+            <li><a href="https://www.linkedin.com/in/utkarsh-waghmare-39a068254/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="devicon-linkedin-plain"></i></a></li>
+            <li><a href="mailto:utkarshwaghmare2004@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3 7 9 6 9-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></li>
+            <li><a href="https://public.tableau.com/app/profile/utkarsh.waghmare/" target="_blank" rel="noopener" aria-label="Tableau Public"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v6M9 6h6M12 15v6M9 18h6M5 9.5v5M2.5 12h5M19 9.5v5M16.5 12h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a></li>
+          </ul>
+        </div>
+
+        <!-- Interactive terminal -->
+        <div class="terminal reveal" id="terminal" aria-label="Interactive terminal. Type help for commands.">
+          <div class="terminal__bar">
+            <span class="tdot r"></span><span class="tdot y"></span><span class="tdot g"></span>
+            <span class="terminal__title">utkarsh@portfolio: ~</span>
+          </div>
+          <div class="terminal__body" id="termBody" tabindex="0">
+            <div id="termOut" aria-live="polite"></div>
+            <form class="terminal__line" id="termForm" autocomplete="off">
+              <label for="termInput" class="prompt">➜ <span>~</span></label>
+              <input id="termInput" type="text" spellcheck="false" aria-label="Terminal command" />
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats strip -->
+      <div class="container">
+        <ul class="stats reveal">
+          <li><strong data-count="1500">0</strong><span>students scored in production (Elevra.ai)</span></li>
+          <li><strong data-count="500" data-suffix="+">0</strong><span>applicants counselled at CampusDekho.ai</span></li>
+          <li><strong data-count="230" data-suffix="+">0</strong><span>tests passing on Elevra.ai</span></li>
+          <li><strong data-count="4">0</strong><span>hackathon podiums &amp; finals</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== 2. ABOUT ========== -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">01 / About</p>
+          <h2>Engineer by training, builder by habit.</h2>
+        </header>
+
+        <div class="about__grid">
+          <div class="about__photo reveal">
+            <picture>
+              <source srcset="assets/utkarsh.webp" type="image/webp" />
+              <img src="assets/utkarsh.jpg" alt="Portrait of Utkarsh Waghmare" width="800" height="1000" loading="lazy" />
+            </picture>
+            <a class="btn btn--primary btn--block" href="assets/Utkarsh_Waghmare_Resume.pdf" download>Download CV (PDF)</a>
+          </div>
+
+          <div class="about__story reveal">
+            <p>I'm studying Electronics &amp; Telecommunication at PICT, but most of my time goes into software. It started with hackathons: building a web-browsing AI agent in a weekend and placing 1st runner-up showed me how much I liked turning an idea into something that runs.</p>
+            <p>Since then, I've built a RAG assistant that refuses to guess when it doesn't know, a voice agent that handles real phone calls, and deployed a team platform onto a live shared server. At CampusDekho.ai I saw the other side too: talking to 500+ students who used the products I helped build.</p>
+            <p>I'm heading toward <strong>AI engineering and backend roles</strong> where reliability matters as much as the model.</p>
+
+            <h3 class="sub">What I do</h3>
+            <ul class="specialties">
+              <li><span class="emoji" aria-hidden="true">🧠</span><div><strong>AI applications</strong><small>RAG, embeddings, LLM tool-calling, multi-agent pipelines</small></div></li>
+              <li><span class="emoji" aria-hidden="true">🔧</span><div><strong>Backend &amp; APIs</strong><small>FastAPI, Node.js, Spring Boot, PostgreSQL</small></div></li>
+              <li><span class="emoji" aria-hidden="true">🖥️</span><div><strong>Frontend</strong><small>React, Next.js, Tailwind</small></div></li>
+              <li><span class="emoji" aria-hidden="true">🚀</span><div><strong>Deployment &amp; ops</strong><small>Linux, nginx, systemd, Docker Compose, debugging from logs</small></div></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="about__cols">
+          <div class="card reveal">
+            <h3 class="sub">How I work</h3>
+            <ul class="values">
+              <li><strong>Evidence over assumption.</strong> I measure before claiming a fix works (retrieval success ~33% → 100%, measured in trials).</li>
+              <li><strong>Fail loudly, not silently.</strong> My apps say "not covered" instead of hallucinating, and my configs fail fast.</li>
+              <li><strong>Test the data, not just the code.</strong> A unit test once caught a bug silently dropping 22% of my dataset.</li>
+              <li><strong>Leave shared spaces as I found them.</strong> I audit a server before I touch it.</li>
+            </ul>
+          </div>
+          <div class="card reveal">
+            <h3 class="sub">Education</h3>
+            <ul class="edu">
+              <li><div><strong>B.E. Electronics &amp; Telecommunication</strong><small>Pune Institute of Computer Technology</small></div><span>2023 – 2027<br /><em>CGPA 8.52</em></span></li>
+              <li><div><strong>HSC</strong><small>Mahatma Phule College, Sangamner</small></div><span>2022<br /><em>76.83%</em></span></li>
+              <li><div><strong>SSC (CBSE)</strong><small>Amrutvahini International School</small></div><span>2020<br /><em>92.6%</em></span></li>
+            </ul>
+            <h3 class="sub">Beyond code</h3>
+            <ul class="tags">
+              <li>Dept. Representative, PICT T&amp;P Cell</li>
+              <li>Marketing Head, PICT EDC</li>
+              <!-- TODO: add 2–3 hobbies / fun facts -->
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 3. SKILLS ========== -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">02 / Skills</p>
+          <h2>Tools I reach for.</h2>
+        </header>
+        <div class="skills" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ========== 4. WORK ========== -->
+    <section class="section" id="work">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">03 / Selected work</p>
+          <h2>Things I've built and shipped.</h2>
+        </header>
+        <div class="filters reveal" role="group" aria-label="Filter projects">
+          <button class="chip is-active" data-filter="all">All</button>
+          <button class="chip" data-filter="ai">AI / GenAI</button>
+          <button class="chip" data-filter="fullstack">Full-Stack</button>
+          <button class="chip" data-filter="infra">Backend &amp; Infra</button>
+          <button class="chip" data-filter="data">Data</button>
+        </div>
+        <div class="projects" id="projectsGrid"></div>
+
+        <h3 class="sub sub--lg reveal" id="playground">Playground / Lab</h3>
+        <div class="lab">
+          <article class="card lab__item reveal">
+            <h4>KnowledgeGraphX</h4>
+            <p>A Java 17 / Spring Boot RAG platform with hybrid pgvector + keyword search, async multi-format ingestion, Redis, WebSockets and JWT/OAuth2.</p>
+            <ul class="stack"><li>Java</li><li>Spring Boot</li><li>pgvector</li><li>Redis</li></ul>
+          </article>
+          <article class="card lab__item reveal">
+            <h4>Sales Performance Dashboard</h4>
+            <p>Tableau KPIs, segment profitability and month-over-month trends.</p>
+            <ul class="stack"><li>Tableau</li><li>Data viz</li></ul>
+            <a class="link" href="https://public.tableau.com/app/profile/utkarsh.waghmare/viz/SalesPerformance_17216480998410/SalesPerformance" target="_blank" rel="noopener">View on Tableau Public ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 5. EXPERIENCE ========== -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">04 / Experience</p>
+          <h2>Where I've worked and led.</h2>
+        </header>
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <span class="timeline__date">Apr 2025 – Sep 2025</span>
+            <h3>Project Development Intern · <span class="hl">CampusDekho.ai</span></h3>
+            <p class="muted">Pune</p>
+            <ul>
+              <li>Co-developed a <strong>College Predictor</strong> and a <strong>Preference List Generator</strong>, which earned <strong>INR 5L in their first year</strong>.</li>
+              <li>Integrated <strong>payment gateway and UPI APIs</strong>; took part in testing, debugging, code reviews and deployment.</li>
+              <li>Counselled <strong>500+ Class 12 applicants</strong>, turning rank and cutoff data into personal shortlists.</li>
+              <li>Sized the market and found counsellor capacity was the growth bottleneck.</li>
+            </ul>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__date">Leadership</span>
+            <h3>Department Representative (E&amp;TC) · <span class="hl">PICT Training &amp; Placement Cell</span></h3>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__date">Leadership</span>
+            <h3>Marketing Head · <span class="hl">PICT Entrepreneurship Development Cell</span></h3>
+          </li>
+        </ol>
+
+        <h3 class="sub sub--lg reveal">Hackathons</h3>
+        <ul class="awards">
+          <li class="card reveal"><span class="award__icon" aria-hidden="true">🥇</span><div><strong>1st Runner-Up</strong><small>HackXLerate Hackathon 2025 by ByteXL · Web Navigator AI</small></div></li>
+          <li class="card reveal"><span class="award__icon" aria-hidden="true">🥈</span><div><strong>2nd Runner-Up</strong><small>Global Digital Health Summit Hackathon 2025 · Meds-AI</small></div></li>
+          <li class="card reveal"><span class="award__icon" aria-hidden="true">🏅</span><div><strong>Finalist, Top 8</strong><small>Cavista Technologies Hackathon 2026</small></div></li>
+          <li class="card reveal"><span class="award__icon" aria-hidden="true">🏅</span><div><strong>Finalist</strong><small>Odoo x SNS Coimbatore Hackathon 2026</small></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== 9. NOTES ========== -->
+    <section class="section" id="notes">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">05 / Engineering notes</p>
+          <h2>Bugs I've met and what they taught me.</h2>
+          <p class="muted">Full write-ups are on the way. Here's the short version.</p>
+        </header>
+        <div class="notes">
+          <article class="card note reveal">
+            <span class="note__tag">Data pipelines</span>
+            <h3>The regex that silently ate 22% of my data</h3>
+            <p><code>\s+</code> matched across newlines and merged speaker turns in 74% of the corpus. No error was raised. A unit test on the data, not the API, caught it.</p>
+          </article>
+          <article class="card note reveal">
+            <span class="note__tag">nginx</span>
+            <h3>Debugging 502s: oversized auth cookies</h3>
+            <p>"upstream sent too big header" in the log. Raising proxy buffers in our own server block only, after a backup and <code>nginx -t</code>: ~25 errors before, zero after.</p>
+          </article>
+          <article class="card note reveal">
+            <span class="note__tag">LLMs</span>
+            <h3>Why I stopped letting the LLM write search queries</h3>
+            <p>Model-written queries succeeded about a third of the time. Building them deterministically took retrieval to 100% in trials. Don't hand the LLM what plain code can do.</p>
+          </article>
+          <article class="card note reveal">
+            <span class="note__tag">Ops</span>
+            <h3>Deploying onto a server already running 21 apps</h3>
+            <p>Audit ports and services first, then a dedicated user, my own ports, systemd units and my own nginx block. All 21 apps stayed up.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 11. CONTACT ========== -->
+    <section class="section section--alt" id="contact">
+      <div class="container contact">
+        <div class="contact__text reveal">
+          <p class="eyebrow">06 / Contact</p>
+          <h2>Let's build something together.</h2>
+          <p class="muted">I'm open to internships and full-time roles in AI engineering and full-stack development. The fastest way to reach me is email.</p>
+          <ul class="contact__list">
+            <li><span>Email</span><a href="mailto:utkarshwaghmare2004@gmail.com">utkarshwaghmare2004@gmail.com</a></li>
+            <li><span>Location</span>Pune, India · IST (UTC+5:30)</li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/utkarsh-waghmare-39a068254/" target="_blank" rel="noopener">utkarsh-waghmare ↗</a></li>
+            <li><span>GitHub</span><a href="https://github.com/beutkarshh" target="_blank" rel="noopener">beutkarshh ↗</a></li>
+            <li><span>Tableau</span><a href="https://public.tableau.com/app/profile/utkarsh.waghmare/" target="_blank" rel="noopener">utkarsh.waghmare ↗</a></li>
+          </ul>
+        </div>
+        <form class="card contact__form reveal" id="contactForm" novalidate>
+          <label>Name<input name="name" type="text" required autocomplete="name" /></label>
+          <label>Email<input name="email" type="email" required autocomplete="email" /></label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px" />
+          <button class="btn btn--primary btn--block" type="submit">Send message</button>
+          <p class="form__status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== 12. FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <nav aria-label="Footer">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#notes">Notes</a><a href="#contact">Contact</a>
+      </nav>
+      <p>© 2026 Utkarsh Waghmare · <a href="index.html">Launch UtkarshOS ↗</a></p>
+    </div>
+  </footer>
+
+  <a href="#home" class="to-top" id="toTop" aria-label="Back to top">↑</a>
+
+  <!-- Project case-study modal -->
+  <dialog class="modal" id="projectModal" aria-labelledby="modalTitle">
+    <button class="modal__close icon-btn" id="modalClose" aria-label="Close">✕</button>
+    <div id="modalContent"></div>
+  </dialog>
+
+  <script src="js/data.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

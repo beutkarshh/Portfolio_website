@@ -1,0 +1,12 @@
+# Originals (the site uses the optimised copies in assets/)
+Photo.png
+E2K231192_UtkarshWaghmare_Resume.pdf
+
+# Resume currently contains a phone number. Remove this line once
+# assets/Utkarsh_Waghmare_Resume.pdf is replaced with a phone-free version.
+assets/Utkarsh_Waghmare_Resume.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

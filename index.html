@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>UtkarshOS · Utkarsh Waghmare, Full-Stack &amp; AI Engineer</title>
+  <meta name="description" content="Utkarsh Waghmare, a Full-Stack & AI Engineer from PICT Pune. Explore his portfolio as an operating system: RAG assistants, AI agents and production web apps." />
+  <meta property="og:title" content="Utkarsh Waghmare: Full-Stack & AI Engineer" />
+  <meta property="og:description" content="I build AI-powered web apps that cite their sources, survive real users, and stay up in production." />
+  <meta property="og:type" content="website" />
+  <!-- After deploying, replace SITE_URL with your real domain (link previews need absolute URLs) -->
+  <meta property="og:url" content="https://SITE_URL/" />
+  <meta property="og:image" content="https://SITE_URL/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Utkarsh Waghmare, Full-Stack & AI Engineer" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://SITE_URL/assets/og-image.png" />
+  <meta name="theme-color" content="#0a0c11" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
+  <link rel="stylesheet" href="css/os.css" />
+</head>
+<body>
+  <!-- Boot screen -->
+  <div class="boot" id="boot" aria-label="UtkarshOS is starting">
+    <pre class="boot__log" id="bootLog"></pre>
+    <div class="boot__logo">
+      <div class="boot__mark">uw<span>.</span></div>
+      <div class="boot__bar"><i></i></div>
+      <p>Starting UtkarshOS…</p>
+    </div>
+    <p class="boot__hint">click or press any key to skip</p>
+  </div>
+
+  <!-- Menu bar -->
+  <header class="menubar">
+    <div class="menubar__left">
+      <div class="menu"><button class="menubar__brand" data-menu="sys" aria-haspopup="true"><span class="brand-dot"></span>UtkarshOS</button></div>
+      <strong class="menubar__app" id="mbApp">Desktop</strong>
+      <div class="menu hide-sm"><button data-menu="apps" aria-haspopup="true">Apps</button></div>
+      <div class="menu hide-sm"><button data-menu="go" aria-haspopup="true">Go</button></div>
+      <div class="menu hide-sm"><button data-menu="help" aria-haspopup="true">Help</button></div>
+    </div>
+    <div class="menubar__right">
+      <button class="status-pill hide-sm" data-open="contact"><i></i>Open to work</button>
+      <svg class="hide-sm" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M2 8.5a15 15 0 0 1 20 0M5.5 12a10 10 0 0 1 13 0M9 15.5a5 5 0 0 1 6 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="19" r="1.4" fill="currentColor"/></svg>
+      <svg class="hide-sm" viewBox="0 0 28 16" width="24" height="14" aria-hidden="true"><rect x="1" y="2" width="22" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="3.5" y="4.5" width="17" height="7" rx="1.5" fill="currentColor"/><rect x="24.5" y="6" width="2" height="4" rx="1" fill="currentColor"/></svg>
+      <time id="clock"></time>
+    </div>
+  </header>
+
+  <!-- Desktop -->
+  <main class="desktop" id="desktop" aria-label="Desktop">
+    <div class="wall-mark" aria-hidden="true">uw<span>.</span></div>
+    <nav class="icons" id="icons" aria-label="Desktop apps"></nav>
+    <aside class="sticky" aria-label="Note">
+      <p class="sticky__pin" aria-hidden="true">📌</p>
+      <p><b>Hey, recruiter!</b></p>
+      <p>Short on time? Open <button class="linkish" data-open="resume">Resume.pdf</button> or <button class="linkish" data-open="contact">Mail</button>.</p>
+      <p>Curious? Try the <button class="linkish" data-open="terminal">Terminal</button> and right-click the desktop.</p>
+      <p class="sticky__sig">~ Utkarsh</p>
+    </aside>
+  </main>
+  <div class="windows" id="windows"></div>
+
+  <!-- Dock -->
+  <nav class="dock" id="dock" aria-label="Dock"></nav>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <div class="ctx" id="ctx" hidden role="menu"></div>
+
+  <!-- Shutdown -->
+  <div class="shutdown" id="shutdown" hidden>
+    <p>It's now safe to <span>hire Utkarsh</span>.</p>
+    <button class="btn btn--primary">⏻ Power on</button>
+  </div>
+
+  <noscript><p class="noscript">UtkarshOS needs JavaScript. <a href="classic.html">Open the classic website</a>.</p></noscript>
+
+  <script src="js/data.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/os.js"></script>
+</body>
+</html>
