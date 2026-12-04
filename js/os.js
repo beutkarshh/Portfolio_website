@@ -154,9 +154,9 @@ function openWindow(id, opt) {
   el.innerHTML = `
     <header class="win__bar">
       <div class="win__lights">
-        <button class="light light--close" data-act="close" aria-label="Close ${esc(opt.title)}"></button>
-        <button class="light light--min" data-act="min" aria-label="Minimize ${esc(opt.title)}"></button>
-        <button class="light light--max" data-act="max" aria-label="Maximize ${esc(opt.title)}"></button>
+        <button class="light light--close" data-act="close" title="Close" aria-label="Close ${esc(opt.title)}"></button>
+        <button class="light light--min" data-act="min" title="Minimise" aria-label="Minimize ${esc(opt.title)}"></button>
+        <button class="light light--max" data-act="max" title="Maximise" aria-label="Maximize ${esc(opt.title)}"></button>
       </div>
       <div class="win__title">${tile(opt, 'tile--xs')}<span>${esc(opt.title)}</span></div>
     </header>
